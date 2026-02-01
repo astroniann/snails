@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+    <title>Cozy Snail Adventure - Smart AI</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <div id="game-container">
+        <div class="hud">
+            <div class="scores">
+                <div class="score-item">SCORE: <span id="score">000</span></div>
+                <div class="score-item" id="highScoreContainer">BEST: <span id="highScore">000</span></div>
+            </div>
+
+            <div class="boost-container">
+                <div class="boost-meter" id="boost-meter">
+                    <div class="boost-bar">
+                        <div class="boost-fill" id="boost-fill"></div>
+                    </div>
+                </div>
+                <div class="boost-status" id="boost-status">READY</div>
+            </div>
+        </div>
+
+        <canvas id="game-canvas"></canvas>
+
+        <div class="controls-hint">
+            <p>🐌 GUIDE WITH MOUSE | ⚡ HOLD SHIFT/CLICK TO BOOST</p>
+        </div>
+
+        <!-- Hidden assets for preloading -->
+        <img id="logo" src="snake-game-ai-gen.png" alt="logo" style="display:none;" />
+        <img id="snail-sprite" src="snail.png" alt="snail" style="display:none;" />
+
+        <!-- Game Over Overlay -->
+        <div id="game-over-overlay" class="hidden">
+            <div class="game-over-content">
+                <h1 class="game-over-title">Game Over</h1>
+                <p class="final-score">Final Score: <span id="final-score">0</span></p>
+                <p class="high-score-display">Best: <span id="best-score">0</span></p>
+                <button id="retry-btn" class="fancy-button">
+                    <span class="button-text">🔄 Retry</span>
+                    <span class="button-glow"></span>
+                </button>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
