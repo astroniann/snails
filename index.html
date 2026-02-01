@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+    <title>Cozy Snail Adventure - Smart AI</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div>
+        <div class="scores">
+            <h1 id="score">000</h1>
+            <h1 id="highScore">000</h1>
+        </div>
+        
+        <!-- Boost Meter -->
+        <div class="boost-meter" id="boost-meter" style="display: none;">
+            <div class="boost-label">BOOST</div>
+            <div class="boost-bar">
+                <div class="boost-fill" id="boost-fill"></div>
+            </div>
+            <div class="boost-status" id="boost-status">READY</div>
+        </div>
+        
+        <div class="game-border-1">
+            <div class="game-border-2">
+                <div class="game-border-3">
+                    <canvas id="game-canvas"></canvas>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Controls Hint -->
+        <div class="controls-hint">
+            <p>🐌 Move Mouse: Guide Your Snail | ⚡ Hold Shift/Left Click: Boost</p>
+        </div>
+        
+        <!-- Hidden assets for preloading -->
+        <img id="logo" src="snake-game-ai-gen.png" alt="logo" style="display:none;" />
+        <img id="snail-sprite" src="snail.png" alt="snail" style="display:none;" />
+    </div>
+</body>
+</html>
