@@ -1,0 +1,135 @@
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #414141;
+    font-family: "VT323", monospace;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.game-border-1{
+    border: #595f43 solid 10px;
+    border-radius: 30px;
+    box-shadow: inset 0 0 0 10px #595f43;
+}
+
+.game-border-2{
+    border: #abb78a solid 8px;
+    border-radius: 26px;
+    box-shadow: inset 0 0 0 10px #abb78a;
+}
+
+.game-border-3{
+    position: relative;
+    border: #8b966c solid 30px;
+    border-radius: 20px;
+    box-shadow: inset 0 0 0 5px #8b966c;
+    background-color: #c4cfa3;
+}
+
+#game-canvas {
+    display: block;
+    cursor: crosshair;
+    image-rendering: pixelated;
+    image-rendering: crisp-edges;
+}
+
+.scores{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    max-width: 550px;
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+
+#score{
+    color: #abb78a;
+}
+
+#score,
+#highScore{
+    font-size: 40px;
+    font-weight: bolder;
+    margin: 10px 0;
+}
+
+#highScore{
+    color: #d8ddca;
+    display: none;
+}
+
+/* Boost Meter Styles */
+.boost-meter {
+    display: none;
+    background: rgba(0, 0, 0, 0.7);
+    border: 3px solid #abb78a;
+    border-radius: 15px;
+    padding: 15px 20px;
+    margin: 15px 0;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    width: 100%;
+    max-width: 400px;
+    box-sizing: border-box;
+}
+
+.boost-label {
+    color: #d8ddca;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 8px;
+    letter-spacing: 3px;
+}
+
+.boost-bar {
+    width: 100%;
+    height: 25px;
+    background: rgba(50, 50, 50, 0.8);
+    border: 2px solid #595f43;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-bottom: 8px;
+    box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.5);
+}
+
+.boost-fill {
+    height: 100%;
+    width: 100%;
+    background: linear-gradient(90deg, #4ecdc4, #44a8a0);
+    transition: width 0.2s ease-out, background 0.3s ease;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(78, 205, 196, 0.5);
+}
+
+.boost-status {
+    color: #abb78a;
+    font-size: 18px;
+    text-align: center;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* Controls Hint */
+.controls-hint {
+    margin-top: 15px;
+    text-align: center;
+    width: 100%;
+    max-width: 550px;
+}
+
+.controls-hint p {
+    color: #abb78a;
+    font-size: 18px;
+    margin: 5px 0;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* Smooth animations */
+* {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
